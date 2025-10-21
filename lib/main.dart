@@ -7,6 +7,7 @@ import 'src/data/models/product.dart';
 import 'src/presentation/screens/product_list/product_list_screen.dart';
 import 'src/presentation/screens/product_detail/product_detail_screen.dart';
 
+//
 /// The entry point of the application.
 void main() async {
   // Ensure that the Flutter binding is initialized.
